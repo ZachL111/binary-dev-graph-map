@@ -1,0 +1,73 @@
+{
+  "repo": "binary-dev-graph-map",
+  "language": "Rust",
+  "category": "Developer tools",
+  "goal": "Build a Rust toolkit that studies graph behavior through log and snapshot fixtures, with replay consistency checks and no network dependency.",
+  "review_model": {
+    "terms": [
+      "change width",
+      "diagnostic quality",
+      "review cost",
+      "safe rewrite"
+    ],
+    "lanes": [
+      "ship",
+      "watch",
+      "hold"
+    ],
+    "score": "signal * 2 + slack + confidence - drag * 3",
+    "purpose": "surface the domain-specific cases that need the most careful review"
+  },
+  "cases": [
+    {
+      "name": "baseline",
+      "focus": "change width",
+      "signal": 78,
+      "slack": 35,
+      "drag": 22,
+      "confidence": 50,
+      "score": 175,
+      "lane": "ship"
+    },
+    {
+      "name": "stress",
+      "focus": "diagnostic quality",
+      "signal": 58,
+      "slack": 42,
+      "drag": 19,
+      "confidence": 58,
+      "score": 159,
+      "lane": "ship"
+    },
+    {
+      "name": "edge",
+      "focus": "review cost",
+      "signal": 83,
+      "slack": 54,
+      "drag": 11,
+      "confidence": 73,
+      "score": 260,
+      "lane": "ship"
+    },
+    {
+      "name": "recovery",
+      "focus": "safe rewrite",
+      "signal": 58,
+      "slack": 41,
+      "drag": 19,
+      "confidence": 89,
+      "score": 189,
+      "lane": "ship"
+    },
+    {
+      "name": "stale",
+      "focus": "change width",
+      "signal": 63,
+      "slack": 32,
+      "drag": 21,
+      "confidence": 68,
+      "score": 163,
+      "lane": "ship"
+    }
+  ]
+}

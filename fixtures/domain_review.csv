@@ -1,0 +1,6 @@
+name,focus,signal,slack,drag,confidence,score,lane
+baseline,change width,78,35,22,50,175,ship
+stress,diagnostic quality,58,42,19,58,159,ship
+edge,review cost,83,54,11,73,260,ship
+recovery,safe rewrite,58,41,19,89,189,ship
+stale,change width,63,32,21,68,163,ship
